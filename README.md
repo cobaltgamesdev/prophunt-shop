@@ -5,7 +5,7 @@ The game downloads `catalog.json` at startup / when the shop opens and applies i
 ## One-time setup
 1. Create a **public** GitHub repo (or gist) and upload `catalog.json`.
 2. Open the file on GitHub, click **Raw**, copy the URL (it starts with `https://raw.githubusercontent.com/...`).
-3. Paste it into `Config/DefaultGame.ini`: `[/Script/PropHunt.PHRemoteShopCatalogProvider]` -> `CatalogUrl=<url>`. Needs one new build, once. Empty = built-in catalogue only. Only `https://` URLs are used.
+3. Paste it into `Config/DefaultGame.ini`: `[/Script/PropHunt.PHRemoteShopCatalogProvider]` -> `CatalogUrl="<url>"` (keep the quotes: without them Unreal reads `//` as a comment and drops the rest). Needs one new build, once. Live: `https://raw.githubusercontent.com/cobaltgamesdev/prophunt-shop/main/catalog.json`. Empty = built-in catalogue only. Only `https://` URLs are used.
 
 After that, edit `catalog.json` on GitHub. Raw files can take about 5 minutes to update. The game re-checks at most once a minute.
 
