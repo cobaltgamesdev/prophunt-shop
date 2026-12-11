@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "featured": ["HAT_CHICKEN_001", "SKIN_GOLDEN_001"],
+  "items": {
+    "SKIN_GOLDEN_001": { "forSale": true },
+    "HAT_BUCKET_001": { "forSale": true },
+    "HAT_CHICKEN_001": { "forSale": true },
+    "HAT_TRAFFICCONE_001": { "forSale": true }
+  }
+}
