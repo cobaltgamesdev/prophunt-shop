@@ -1,10 +1,96 @@
 {
   "version": 1,
-  "featured": ["HAT_CHICKEN_001", "SKIN_GOLDEN_001"],
+  "featured": [
+    "HAT_CHICKEN_001",
+    "SKIN_GOLDEN_001"
+  ],
   "items": {
-    "SKIN_GOLDEN_001": { "forSale": true },
-    "HAT_BUCKET_001": { "forSale": true },
-    "HAT_CHICKEN_001": { "forSale": true },
-    "HAT_TRAFFICCONE_001": { "forSale": true }
+    "SKIN_GOLDEN_001": {
+      "forSale": true
+    },
+    "HAT_BUCKET_001": {
+      "forSale": true
+    },
+    "HAT_CHICKEN_001": {
+      "forSale": true
+    },
+    "HAT_TRAFFICCONE_001": {
+      "forSale": true
+    },
+    "HAT_WOODENCRATE_001": {
+      "forSale": true
+    },
+    "HAT_CARDBOARDBOX_001": {
+      "forSale": true
+    },
+    "HAT_STORAGETUB_001": {
+      "forSale": true
+    },
+    "HAT_OFFICEBIN_001": {
+      "forSale": true
+    },
+    "HAT_VASE_001": {
+      "forSale": true
+    },
+    "HAT_FLOWERPOT_001": {
+      "forSale": true
+    },
+    "HAT_PLANTPOT_001": {
+      "forSale": true
+    },
+    "HAT_CACTUS_001": {
+      "forSale": true
+    },
+    "HAT_DESKLAMP_001": {
+      "forSale": true
+    },
+    "HAT_RADIO_001": {
+      "forSale": true
+    },
+    "HAT_MUG_001": {
+      "forSale": true
+    },
+    "BACK_BACKPACK_001": {
+      "forSale": true
+    },
+    "BACK_SUITCASE_001": {
+      "forSale": true
+    },
+    "BACK_JETPACK_001": {
+      "forSale": true
+    },
+    "BACK_BOOMBOX_001": {
+      "forSale": true
+    },
+    "BACK_TOOLBOX_001": {
+      "forSale": true
+    },
+    "SKIN_SILVER_001": {
+      "forSale": true
+    },
+    "SKIN_AQUA_001": {
+      "forSale": true
+    },
+    "SKIN_LAVENDER_001": {
+      "forSale": true
+    },
+    "SKIN_BUBBLEGUM_001": {
+      "forSale": true
+    },
+    "SKIN_LIME_001": {
+      "forSale": true
+    },
+    "SKIN_PUMPKIN_001": {
+      "forSale": true
+    },
+    "SKIN_CLAY_001": {
+      "forSale": true
+    },
+    "SKIN_PEARL_001": {
+      "forSale": true
+    },
+    "SKIN_SHADOW_001": {
+      "forSale": true
+    }
   }
 }
